@@ -1,5 +1,8 @@
 use std::{collections::HashMap, fs::read_to_string, io};
 
+pub mod challenge1;
+pub mod challenge2;
+
 #[cfg(test)]
 pub const TEST_FILE: &str = "test/day1.test.txt";
 

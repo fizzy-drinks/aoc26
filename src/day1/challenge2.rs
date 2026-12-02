@@ -1,6 +1,6 @@
 use std::{collections::HashMap, io};
 
-use crate::shared::get_ids;
+use crate::day1::get_ids;
 
 #[cfg(test)]
 pub const TEST_FILE: &str = "test/day1.test.txt";
